@@ -1,0 +1,21 @@
+[
+  {
+    "id": 1,
+    "nome": "São Francisco de Assis",
+    "descricao": "Padroeiro dos animais e da ecologia.",
+    "escolhido": false
+  },
+  {
+    "id": 2,
+    "nome": "Santa Terezinha do Menino Jesus",
+    "descricao": "Conhecida como a santa das rosas.",
+    "escolhido": false
+  },
+  {
+    "id": 3,
+    "nome": "São José",
+    "descricao": "Esposo de Maria e pai adotivo de Jesus.",
+    "escolhido": false
+  }
+  
+]
